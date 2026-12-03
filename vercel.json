@@ -3,15 +3,15 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/issues/2026-12-03/"
+      "destination": "/issues/2026-12-04/"
     },
     {
       "source": "/brief",
-      "destination": "/issues/2026-12-03/brief/"
+      "destination": "/issues/2026-12-04/brief/"
     },
     {
       "source": "/alpha",
-      "destination": "/issues/2026-12-03/alpha/"
+      "destination": "/issues/2026-12-04/alpha/"
     }
   ]
 }
